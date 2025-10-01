@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Mennonite sofa set",
+    "company": "Mennonite",
+    "description": "Frame: Solid wood, Plywood, Particleboard, Fibreboard, Polyurethane foam 20 kg/cu.m., Polyurethane foam 30 kg/cu.m., Polyester wadding, Non-woven polypropylene, Polyurethane foam 25 kg/cu.m. Metal parts: Steel Leg: Solid birch, Clear lacquer Cover: 62% polyurethane, 29% polyester, 9% cotton Cover, other surfaces: 100% polyester Seat cushion: Highly resilient polyurethane foam (cold foam) 35 kg/cu.m., Polyester wadding Lining: Non-woven polypropylene Back fabric: 100 % polyester Coated fabric: 75% polyester, 25% cotton, 100% polyurethane Cover Clean with a duster or vacuum lightly using the soft brush attachment. Do not wash. Do not bleach. Do not tumble dry. Do not iron. Do not dryclean. Wipe dry with a clean cloth. Light stains can be removed with a sponge damped in water or a mild soapy solution. Protect from direct sunlight to prevent drying-out.",
+    "featured": true,
+    "image": "https://images.pexels.com/photos/6980714/pexels-photo-6980714.jpeg",
+    "price": 19799,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "Ottoman bed, white stained oak",
+    "company": "Ottoman",
+    "description": "Head/footboard: Particleboard, Fibreboard, Honeycomb structure paper filling (min. 70% recycled), Oak veneer, Stain, Clear acrylic lacquer, Printed and embossed acrylic paint, ABS plastic Bedside: Particleboard, Fibreboard, Honeycomb structure paper filling (min. 70% recycled), Oak veneer, Stain, Clear acrylic lacquer, Printed and embossed acrylic paint, Paper foil, ABS plastic Bed base: Steel, Epoxy/polyester powder coating Slatted bed base: Beech veneer, Birch veneer Bottom: Fibreboard, Paper foil, Printed acrylic paint Wipe clean with a cloth dampened in a mild cleaner. Wipe dry with a clean cloth.",
+    "featured": true,
+    "image": "https://images.pexels.com/photos/279746/pexels-photo-279746.jpeg",
+    "price": 23749,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "Swivel chair, vissle grey",
+    "company": "Homestead",
+    "description": "Plastic part: Polypropylene plastic, Polyethylene plastic Base plate/ Adjustment lever: Steel, Epoxy powder coating Base: Steel, Epoxy/polyester powder coating Frame: Expanded polystyrene plastic, Particleboard, Layer-glued wood veneer Seat cushion: Polyurethane foam 25 kg/cu.m. Lining: Non-woven polypropylene Zipper: 100% polyester Fabric: 100 % polyester",
+    "featured": true,
+    "image": "https://images.pexels.com/photos/14245340/pexels-photo-14245340.jpeg",
+    "price": 8499,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "Table+2 folding chairs, outdoor, brown stained/kuddarna beig",
+    "company": "Comfora",
+    "description": "Gateleg table, outdoor/ chair, outdoor Solid acacia, Acrylic stain Chair cushion, outdoor Cushion cover: 100% polyester (min. 90% recycled) Filling: 100 % polyester (100% recycled)",
+    "featured": false,
+    "image": "https://images.pexels.com/photos/7193649/pexels-photo-7193649.jpeg",
+    "price": 11699,
+    "clerkId": "clerkId"
+  },
+    {
+    "name": "Tv storage combination/glass doors",
+    "company": "Modenza",
+    "description": "Back panel: Fibreboard, Paper foil, Plastic foil Panel: Particleboard, Honeycomb structure paper filling (100% recycled), Fibreboard, Paper foil, Plastic edging, Plastic edging, Paper foil Panel/ Top: Particleboard, Honeycomb structure paper filling (100% recycled), Fibreboard, Paper foil, Paper foil, Plastic edging, Plastic edging, Paper foil Frame Panel: Particleboard, Honeycomb structure paper filling (100% recycled), Fibreboard, Paper foil, Plastic edging, Plastic edging, Paper foil",
+    "featured": true,
+    "image": "https://images.pexels.com/photos/7147363/pexels-photo-7147363.jpeg",
+    "price": 13499,
+    "clerkId": "clerkId"
+  },
+  {
+    "name": "Desk, white stained oak",
+    "company": "Luxora",
+    "description": "Table top Particleboard, Oak veneer, Tinted clear acrylic lacquer, Foil, ABS plastic Underframe for table top Total composition: 100% polyester Leg/ Underframe/ Mounting plate: Steel, Epoxy/polyester powder coating Feet: Aluminium, Epoxy/polyester powder coating Cable management: Stainless steel, 70% rubber, 30% polyester Desk Wipe clean with a mild soapy solution. Wipe dry with a clean cloth. Table top/underframe for table top Check regularly that all assembly fastenings are properly tightened and retighten when necessary.",
+    "featured": true,
+    "image": "https://images.pexels.com/photos/265129/pexels-photo-265129.jpeg",
+    "price": 10399,
+    "clerkId": "clerkId"
+  }
+]
